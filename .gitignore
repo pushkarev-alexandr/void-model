@@ -1,0 +1,5 @@
+__pycache__/
+.venv/
+.vscode/
+CogVideoX-Fun-V1.5-5b-InP/
+void_pass1.safetensors
